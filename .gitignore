@@ -1,0 +1,14 @@
+﻿site/
+__pycache__/
+.env
+*.env
+*.pem
+*.key
+*.p12
+*credentials*
+*secret*
+*token*
+*.json
+.DS_Store
+Thumbs.db
+.vscode/

@@ -1,0 +1,29 @@
+site_name: Base de Conhecimento
+site_description: Documentação interna Going2 Tech
+site_url: https://SUA-URL.pages.dev
+repo_url: https://github.com/gustavoargoze-G2/base-de-conhecimentos.git
+
+theme:
+  name: material
+  language: pt-BR
+  features:
+    - navigation.sections
+    - navigation.top
+    - navigation.instant
+    - content.code.copy
+    - search.suggest
+    - search.highlight
+
+markdown_extensions:
+  - admonition
+  - toc:
+      permalink: true
+  - tables
+  - attr_list
+  - def_list
+
+plugins:
+  - search
+
+nav:
+  - Início: index.md
